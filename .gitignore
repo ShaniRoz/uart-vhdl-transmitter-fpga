@@ -1,0 +1,50 @@
+# Quartus generated files
+*.qws
+*.qdf
+*.qpf
+*.qsf
+*.sof
+*.pof
+*.jic
+*.rpt
+*.summary
+*.smsg
+*.chg
+*.pin
+*.fit.*
+*.sta.*
+*.flow.*
+*.map.*
+*.asm.*
+*.tan.*
+*.eda.*
+*.done
+*.sld
+*.jdi
+*.qws
+
+# Quartus folders
+db/
+incremental_db/
+output_files/
+simulation/
+
+# ModelSim / Questa generated files
+work/
+transcript
+vsim.wlf
+*.wlf
+*.vstf
+*.mpf
+*.mti
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.bak
+*.tmp
+*.log
